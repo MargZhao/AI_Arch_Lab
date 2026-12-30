@@ -81,7 +81,9 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\deploy-local.ps1 -Serv
 
 ## Architecture Modeling
 
-在 `#/architecture/zigzag/intro` 学习 ZigZag 的源码结构、Workload、Hardware、Spatial/Temporal Mapping、LOMA、Memory Allocation 与 Cost Model。交互实验在浏览器运行。Experiment 读取 ZigZag 3.10.1 已运行的结构化结果和原生 CME，可下载 YAML、ONNX 与日志。ZigZag-LLM 使用独立入口。
+在 `#/architecture/zigzag/intro` 学习 ZigZag 的源码结构、Workload、Hardware、Spatial/Temporal Mapping、LOMA、Memory Allocation 与 Cost Model。交互实验在浏览器运行。Experiment 读取 ZigZag 3.10.1 已运行的结构化结果和原生 CME，可下载 YAML、ONNX 与日志。
+
+Phase 2 的 `#/architecture/zigzag-llm` 提供 Prefill、Decode、KV Cache 教学实验和六组 ZigZag-LLM 原生分析结果。独立 Python 环境仍使用 ZigZag 3.6.0，复现入口为 `python scripts/zigzag/run_llm_lab.py`。详见 [ZigZag-LLM 复现指南](docs/ZIGZAG-LLM.md)。
 
 复现实验在独立 Python 环境执行 `python scripts/zigzag/run_lab.py`，正式版本和安装命令见 [ZigZag 复现与扩展](docs/ZIGZAG.md)。新增课程章节时更新 `src/topics/architecture/content/chapters.ts`，对应源码定位和快照由 `scripts/zigzag/` 生成。
 
