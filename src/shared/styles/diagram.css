@@ -1,0 +1,16 @@
+.diagram-node{cursor:pointer;outline:none}
+.diagram-node rect{fill:var(--node-fill);stroke:var(--node-ink);stroke-width:1}
+.diagram-node text{fill:#25372f;text-anchor:middle;font:600 12px 'Segoe UI',sans-serif;pointer-events:none}
+.diagram-node .node-note{font:10px ui-monospace,Consolas,monospace}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) rect{fill:#edf0ee;stroke:#a9b1ac}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) text{fill:#54605a}
+.diagram-node.neighbor:not(.selected) rect{stroke-dasharray:3 2;stroke-width:2}
+.has-operator-selection .diagram-node:not(.selected):is(:hover,:focus-visible) rect{stroke:#275e49;stroke-width:2.5}
+.diagram-node.selected rect{fill:#acdfc2;stroke:#124a35;stroke-width:3.5}
+.diagram-node.selected text{fill:#123626}
+.diagram-node.selected .node-note{font-weight:700}
+.edge{fill:none;stroke:#81948b;stroke-width:1.35}
+.edge.aux{stroke:#8a72a9;stroke-dasharray:4 3}
+.edge.residual{stroke:#c08448;stroke-dasharray:5 3}
+.edge-label{fill:var(--muted,#475850);font:10px ui-monospace,Consolas,monospace;text-anchor:middle;paint-order:stroke;stroke:var(--subtle,#f5f6f2);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+

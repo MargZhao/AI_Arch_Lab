@@ -1,0 +1,17 @@
+<svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 103" role="img" aria-label="DiT training"><title>DiT training</title><style>.diagram-node{cursor:pointer;outline:none}
+.diagram-node rect{fill:var(--node-fill);stroke:var(--node-ink);stroke-width:1}
+.diagram-node text{fill:#25372f;text-anchor:middle;font:600 12px 'Segoe UI',sans-serif;pointer-events:none}
+.diagram-node .node-note{font:10px ui-monospace,Consolas,monospace}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) rect{fill:#edf0ee;stroke:#a9b1ac}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) text{fill:#54605a}
+.diagram-node.neighbor:not(.selected) rect{stroke-dasharray:3 2;stroke-width:2}
+.has-operator-selection .diagram-node:not(.selected):is(:hover,:focus-visible) rect{stroke:#275e49;stroke-width:2.5}
+.diagram-node.selected rect{fill:#acdfc2;stroke:#124a35;stroke-width:3.5}
+.diagram-node.selected text{fill:#123626}
+.diagram-node.selected .node-note{font-weight:700}
+.edge{fill:none;stroke:#81948b;stroke-width:1.35}
+.edge.aux{stroke:#8a72a9;stroke-dasharray:4 3}
+.edge.residual{stroke:#c08448;stroke-dasharray:5 3}
+.edge-label{fill:var(--muted,#475850);font:10px ui-monospace,Consolas,monospace;text-anchor:middle;paint-order:stroke;stroke:var(--subtle,#f5f6f2);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+
+</style><defs><marker id="arrow-dittraining" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#81948b"/></marker></defs><polyline class="edge " points="168,52 208,52" marker-end="url(#arrow-dittraining)"/> <polyline class="edge " points="352,52 392,52" marker-end="url(#arrow-dittraining)"/> <polyline class="edge " points="536,52 576,52" marker-end="url(#arrow-dittraining)"/> <polyline class="edge " points="720,52 760,52" marker-end="url(#arrow-dittraining)"/> <polyline class="edge " points="904,52 944,52" marker-end="url(#arrow-dittraining)"/> <polyline class="edge " points="1088,52 1128,52" marker-end="url(#arrow-dittraining)"/> <g class="diagram-node" data-op="stage.0"  transform="translate(24,25)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Image</text></g><g class="diagram-node" data-op="stage.1"  transform="translate(208,25)" style="--node-fill:#e2efea;--node-ink:#397a66"><rect width="144" height="54" rx="7"/><text x="72" y="32">VAE Encoder</text></g><g class="diagram-node" data-op="stage.2"  transform="translate(392,25)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Clean Latent</text></g><g class="diagram-node" data-op="stage.3"  transform="translate(576,25)" style="--node-fill:#e2efea;--node-ink:#397a66"><rect width="144" height="54" rx="7"/><text x="72" y="32">Sample t + Noise</text></g><g class="diagram-node" data-op="stage.4"  transform="translate(760,25)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Noisy Latent</text></g><g class="diagram-node" data-op="stage.5"  transform="translate(944,25)" style="--node-fill:#e2efea;--node-ink:#397a66"><rect width="144" height="54" rx="7"/><text x="72" y="32">DiT</text></g><g class="diagram-node" data-op="stage.6"  transform="translate(1128,25)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Loss</text></g></svg>

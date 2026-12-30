@@ -1,0 +1,298 @@
+{
+    "outputs": {
+        "memory": {
+            "utilization": {
+                "O": [
+                    0.375,
+                    3.814697265625e-05
+                ],
+                "I": [
+                    0.375,
+                    3.814697265625e-05
+                ],
+                "W": [
+                    0.375,
+                    3.814697265625e-05
+                ]
+            },
+            "word_accesses": {
+                "O": [
+                    {
+                        "rd_out_to_low": 4,
+                        "wr_in_by_low": 4,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    },
+                    {
+                        "rd_out_to_low": 0,
+                        "wr_in_by_low": 4,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ],
+                "I": [
+                    {
+                        "rd_out_to_low": 1,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 1
+                    },
+                    {
+                        "rd_out_to_low": 8,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ],
+                "W": [
+                    {
+                        "rd_out_to_low": 2,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 1
+                    },
+                    {
+                        "rd_out_to_low": 8,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ]
+            }
+        },
+        "energy": {
+            "energy_total": 333.12,
+            "operational_energy": 5.12,
+            "memory_energy": 328.0,
+            "memory_energy_breakdown_per_level": {
+                "O": [
+                    5.0,
+                    80
+                ],
+                "I": [
+                    1.25,
+                    120
+                ],
+                "W": [
+                    1.75,
+                    120
+                ]
+            },
+            "memory_energy_breakdown_per_level_per_operand": {
+                "O": [
+                    {
+                        "rd_out_to_low": 2.0,
+                        "wr_in_by_low": 3.0,
+                        "rd_out_to_high": 0.0,
+                        "wr_in_by_high": 0.0
+                    },
+                    {
+                        "rd_out_to_low": 0,
+                        "wr_in_by_low": 80,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ],
+                "I": [
+                    {
+                        "rd_out_to_low": 0.5,
+                        "wr_in_by_low": 0.0,
+                        "rd_out_to_high": 0.0,
+                        "wr_in_by_high": 0.75
+                    },
+                    {
+                        "rd_out_to_low": 120,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ],
+                "W": [
+                    {
+                        "rd_out_to_low": 1.0,
+                        "wr_in_by_low": 0.0,
+                        "rd_out_to_high": 0.0,
+                        "wr_in_by_high": 0.75
+                    },
+                    {
+                        "rd_out_to_low": 120,
+                        "wr_in_by_low": 0,
+                        "rd_out_to_high": 0,
+                        "wr_in_by_high": 0
+                    }
+                ]
+            }
+        },
+        "latency": {
+            "data_onloading": 16.0,
+            "computation": 37.0,
+            "data_offloading": 4.0
+        },
+        "spatial": {
+            "mac_utilization": {
+                "ideal": 1.0,
+                "stalls": 0.43243243243243246,
+                "stalls_onloading": 0.3018867924528302,
+                "stalls_onloading_offloading": 0.2807017543859649
+            }
+        }
+    },
+    "inputs": {
+        "accelerator": {
+            "id": 0,
+            "name": "lab_array",
+            "operational_array": {
+                "operational_unit": {
+                    "energy_cost": 0.04,
+                    "area": 1
+                },
+                "dimensions": {
+                    "D1": 2,
+                    "D2": 2,
+                    "D3": 2
+                },
+                "systolic_dimensions": []
+            },
+            "memory_hierarchy": [
+                "MemoryLevel(instance=sram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})",
+                "MemoryLevel(instance=dram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})"
+            ],
+            "mem_hierarchy_dict": {
+                "I1": [
+                    "MemoryLevel(instance=sram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})",
+                    "MemoryLevel(instance=dram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})"
+                ],
+                "I2": [
+                    "MemoryLevel(instance=sram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})",
+                    "MemoryLevel(instance=dram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})"
+                ],
+                "O": [
+                    "MemoryLevel(instance=sram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})",
+                    "MemoryLevel(instance=dram,operands=[I1, I2, O], served_dimensions={D1, D2, D3})"
+                ]
+            },
+            "dataflows": null,
+            "mem_size_dict": {
+                "I1": [
+                    2048,
+                    16777216
+                ],
+                "I2": [
+                    2048,
+                    16777216
+                ],
+                "O": [
+                    2048,
+                    16777216
+                ]
+            },
+            "mem_r_bw_dict": {},
+            "mem_w_bw_dict": {},
+            "mem_r_bw_min_dict": {},
+            "mem_w_bw_min_dict": {},
+            "mem_sharing_list": [
+                {
+                    "I1": 0,
+                    "I2": 0,
+                    "O": 0
+                },
+                {
+                    "I1": 1,
+                    "I2": 1,
+                    "O": 1
+                }
+            ]
+        },
+        "layer": {
+            "name": "onnx_gemm",
+            "type": "MatMul",
+            "equation": "O[d][k] = I[d][c] * W[c][k]",
+            "equation_relations": [],
+            "loop_dimensions": {
+                "C": 8,
+                "D": 4,
+                "K": 4
+            },
+            "operand_precision": {
+                "W": 8,
+                "I": 8,
+                "O_final": 8,
+                "O": 16
+            },
+            "user_spatial_mapping": {
+                "D1": {
+                    "D": 2
+                },
+                "D2": {
+                    "K": 2
+                },
+                "D3": {
+                    "C": 2
+                }
+            },
+            "memory_operand_links": {
+                "I": "I1",
+                "W": "I2",
+                "O": "O"
+            }
+        },
+        "spatial_mapping": {
+            "I": [
+                [
+                    "(D, 2)",
+                    "(K, 2)",
+                    "(C, 2)"
+                ],
+                [],
+                []
+            ],
+            "W": [
+                [
+                    "(D, 2)",
+                    "(K, 2)",
+                    "(C, 2)"
+                ],
+                [],
+                []
+            ],
+            "O": [
+                [
+                    "(D, 2)",
+                    "(K, 2)",
+                    "(C, 2)"
+                ],
+                [],
+                []
+            ]
+        },
+        "temporal_mapping": {
+            "O": [
+                [
+                    "(K, 2)",
+                    "(D, 2)",
+                    "(C, 2)",
+                    "(C, 2)"
+                ],
+                []
+            ],
+            "I": [
+                [
+                    "(K, 2)",
+                    "(D, 2)",
+                    "(C, 2)",
+                    "(C, 2)"
+                ],
+                []
+            ],
+            "W": [
+                [
+                    "(K, 2)",
+                    "(D, 2)",
+                    "(C, 2)",
+                    "(C, 2)"
+                ],
+                []
+            ]
+        }
+    }
+}

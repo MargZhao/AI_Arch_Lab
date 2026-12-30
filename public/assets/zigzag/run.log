@@ -1,0 +1,44 @@
+WARNING:zigzag.parser.mapping_factory:Operator Gemm not defined in mapping. Using default mapping instead.
+INFO:zigzag.stages.workload_iterator:Processing  gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:gemm: Launching spatial mapping {D1: {M: 2}, D2: {N: 2}, D3: {K: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(gemm, Core(0)) with energy 3.381e+02 and latency 4.500e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-uneven\output/gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 3.381e+02 and latency 4.500e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-uneven\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-uneven\output/list_of_cmes.pickle.
+INFO:zigzag.stages.workload_iterator:Processing  gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:gemm: Launching spatial mapping {D1: {M: 2}, D2: {N: 2}, D3: {K: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(gemm, Core(0)) with energy 3.381e+02 and latency 4.500e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-even\output/gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 3.381e+02 and latency 4.500e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-even\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-even\output/list_of_cmes.pickle.
+INFO:zigzag.stages.workload_iterator:Processing  gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:gemm: Launching spatial mapping {D1: {M: 4}, D2: {N: 4}, D3: {K: 4}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(gemm, Core(0)) with energy 3.326e+02 and latency 2.400e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-wide\output/gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 3.326e+02 and latency 2.400e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-wide\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-wide\output/list_of_cmes.pickle.
+WARNING:zigzag.parser.mapping_factory:Operator Conv not defined in mapping. Using default mapping instead.
+INFO:zigzag.stages.workload_iterator:Processing  conv...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:conv: Launching spatial mapping {D1: {OY: 2}, D2: {K: 2}, D3: {C: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(conv, Core(0)) with energy 1.010e+03 and latency 3.550e+02 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\conv-uneven\output/conv_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 1.010e+03 and latency 3.550e+02 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\conv-uneven\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\conv-uneven\output/list_of_cmes.pickle.
+INFO:zigzag.stages.workload_iterator:Processing  qk...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:qk: Launching spatial mapping {D1: {M: 2}, D2: {N: 2}, D3: {D: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(qk, Core(0)) with energy 6.767e+02 and latency 9.800e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\qk-uneven\output/qk_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 6.767e+02 and latency 9.800e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\qk-uneven\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\qk-uneven\output/list_of_cmes.pickle.
+WARNING:zigzag.parser.mapping_factory:Operator MatMul not defined in mapping. Using default mapping instead.
+INFO:zigzag.parser.onnx.onnx_model_parser:Created ONNXWorkload graph with 1 nodes and 0 edges.
+INFO:zigzag.stages.workload_iterator:Processing  onnx_gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:onnx_gemm: Launching spatial mapping {D1: {D: 2}, D2: {K: 2}, D3: {C: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(onnx_gemm, Core(0)) with energy 3.331e+02 and latency 5.700e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-onnx\output/onnx_gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 3.331e+02 and latency 5.700e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-onnx\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\gemm-onnx\output/list_of_cmes.pickle.
+INFO:zigzag.stages.workload_iterator:Processing  gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:gemm: Launching spatial mapping {D1: {M: 2}, D2: {N: 2}, D3: {K: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(gemm, Core(0)) with energy 2.508e+03 and latency 8.000e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-even\output/gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 2.508e+03 and latency 8.000e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-even\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-even\output/list_of_cmes.pickle.
+INFO:zigzag.stages.workload_iterator:Processing  gemm...
+INFO:zigzag.stages.mapping.spatial_mapping_generation:gemm: Launching spatial mapping {D1: {M: 2}, D2: {N: 2}, D3: {K: 2}}.
+INFO:zigzag.stages.results.save:Saved CostModelEvaluation(gemm, Core(0)) with energy 2.508e+03 and latency 8.000e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-uneven\output/gemm_complete.json
+INFO:zigzag.stages.results.save:Saved CumulativeCME with energy 2.508e+03 and latency 8.000e+01 to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-uneven\output/overall_simple.json
+INFO:zigzag.stages.results.save:Saved pickled list of 1 CMEs to D:\personal_shit\ai-architecture-lab\artifacts\zigzag\fixed-uneven\output/list_of_cmes.pickle.

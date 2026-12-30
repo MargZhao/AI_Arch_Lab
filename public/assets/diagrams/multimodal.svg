@@ -1,0 +1,17 @@
+<svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 106" role="img" aria-label="Multimodal pipeline"><title>Multimodal pipeline</title><style>.diagram-node{cursor:pointer;outline:none}
+.diagram-node rect{fill:var(--node-fill);stroke:var(--node-ink);stroke-width:1}
+.diagram-node text{fill:#25372f;text-anchor:middle;font:600 12px 'Segoe UI',sans-serif;pointer-events:none}
+.diagram-node .node-note{font:10px ui-monospace,Consolas,monospace}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) rect{fill:#edf0ee;stroke:#a9b1ac}
+.has-operator-selection .diagram-node:not(.selected):not(.neighbor) text{fill:#54605a}
+.diagram-node.neighbor:not(.selected) rect{stroke-dasharray:3 2;stroke-width:2}
+.has-operator-selection .diagram-node:not(.selected):is(:hover,:focus-visible) rect{stroke:#275e49;stroke-width:2.5}
+.diagram-node.selected rect{fill:#acdfc2;stroke:#124a35;stroke-width:3.5}
+.diagram-node.selected text{fill:#123626}
+.diagram-node.selected .node-note{font-weight:700}
+.edge{fill:none;stroke:#81948b;stroke-width:1.35}
+.edge.aux{stroke:#8a72a9;stroke-dasharray:4 3}
+.edge.residual{stroke:#c08448;stroke-dasharray:5 3}
+.edge-label{fill:var(--muted,#475850);font:10px ui-monospace,Consolas,monospace;text-anchor:middle;paint-order:stroke;stroke:var(--subtle,#f5f6f2);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+
+</style><defs><marker id="arrow-multimodalpipeline" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#81948b"/></marker></defs><polyline class="edge " points="164,55 269,55" marker-end="url(#arrow-multimodalpipeline)"/> <text class="edge-label" x="216.5" y="47">[B, T, C, H, W]</text><polyline class="edge " points="413,55 518,55" marker-end="url(#arrow-multimodalpipeline)"/> <text class="edge-label" x="465.5" y="47">[N, C T_p P^2]</text><polyline class="edge " points="662,55 767,55" marker-end="url(#arrow-multimodalpipeline)"/> <text class="edge-label" x="714.5" y="47">[N, D]</text><polyline class="edge " points="911,55 1016,55" marker-end="url(#arrow-multimodalpipeline)"/> <text class="edge-label" x="963.5" y="47">[N′, D_LLM]</text><g class="diagram-node" data-op="source"  transform="translate(20,28)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Image / Video</text></g><g class="diagram-node" data-op="processor"  transform="translate(269,28)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Image Processor</text></g><g class="diagram-node" data-op="encoder"  transform="translate(518,28)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Vision Encoder</text></g><g class="diagram-node" data-op="projector"  transform="translate(767,28)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">Merger / Projector</text></g><g class="diagram-node" data-op="embeds"  transform="translate(1016,28)" style="--node-fill:#edf0f2;--node-ink:#63727c"><rect width="144" height="54" rx="7"/><text x="72" y="32">LLM Input Embeds</text></g></svg>

@@ -1,0 +1,36 @@
+.dit-hero {grid-template-columns:minmax(0,1.7fr) minmax(240px,1fr)}
+.dit-hero h1 {font-size:clamp(38px,3.75vw,68px)}
+.dit-hero-shape {justify-self:stretch;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;color:var(--accent);padding:34px 16px 24px;border:1px solid var(--line);border-radius:10px;background:var(--accent-bg)}
+.dit-hero-shape code {padding:10px 17px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:18px}
+.dit-hero-shape div {width:100%;text-align:center;font:12px var(--mono);margin-top:6px}
+.dit-site section>h3 {margin:16px 0 7px}
+.dit-site section>p {margin:8px 0 12px}
+.dit-demo {margin-top:16px}
+.dit-noise-figures {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 20px}
+.dit-noise-figures figure {margin:0;color:var(--muted);font-size:12px}
+.dit-noise-figures canvas {display:block;width:100%;height:auto;max-height:190px;object-fit:cover;image-rendering:pixelated;border-radius:6px;background:var(--subtle)}
+.dit-demo-controls {padding:8px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.dit-demo-controls input[type=range] {max-width:200px}
+.dit-config input {width:84px}
+.dit-config .button {margin-left:auto}
+.dit-reference-viewport {max-height:min(75vh,720px)}
+.dit-summary-body {padding:12px 20px}
+.dit-summary-body p {margin:5px 0}
+.dit-summary-body details {margin-top:9px}
+.dit-metrics .metric strong {font-size:clamp(11px,1.1vw,18px)}
+.dit-share {display:flex;height:16px;overflow:hidden;border-radius:4px;margin:12px 0 5px}
+.dit-share-key {display:flex;flex-wrap:wrap;gap:4px 15px;font-size:12px}
+.dit-share-key i {display:inline-block;width:8px;height:8px;margin-right:4px;border-radius:2px}
+.share-0 {background:#4d987f}.share-1 {background:#79b19f}.share-2 {background:#d6aa75}.share-3 {background:#9a84bc}
+.dit-formula-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.dit-formula {border:1px solid var(--line);background:var(--subtle);margin-top:6px;padding:8px;border-radius:6px;overflow-wrap:anywhere}
+.dit-formula small {display:block;color:var(--muted)}
+.dit-formula>div code {color:var(--accent)}
+.dit-step-strip {display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 20px 11px;font-size:13px}
+.dit-step-axis {margin:4px 20px 10px;display:flex;height:16px;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.dit-step-axis button {min-width:0;padding:0;border:0;border-right:1px solid var(--paper);border-radius:0;background:var(--accent-bg)}
+.dit-step-axis button[aria-pressed=true],.dit-step-axis button:hover {background:var(--accent)}
+.dit-site .mapping-controls {grid-template-columns:repeat(3,minmax(0,1fr)) repeat(2,minmax(84px,.48fr))}
+@media(max-width:840px){.dit-site .mapping-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dit-hero{grid-template-columns:1fr}.dit-formula-grid{grid-template-columns:1fr}.dit-metrics{grid-auto-flow:row;grid-template-columns:1fr 1fr}}
+

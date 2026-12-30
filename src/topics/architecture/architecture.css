@@ -1,0 +1,85 @@
+/* Architecture Modeling uses the site's shared panel, typography and diagram tokens. */
+.zz-sidebar{max-height:calc(100vh - 118px);padding-top:12px}
+.zz-sidebar nav{max-height:calc(100vh - 180px);overflow-y:auto}
+.zz-sidebar nav a{font-size:13px;padding:7px 9px;justify-content:space-between}
+.zz-sidebar nav small{font:11px var(--mono);color:var(--accent)}
+.zz-sidebar nav .zz-tool{font-weight:650;margin-top:4px}
+.zz-main{min-width:0;padding-bottom:48px}
+.zz-lesson-head{padding:56px 0 30px;max-width:840px}
+.zz-lesson-head h1{font-size:clamp(30px,4vw,55px);line-height:1.08;letter-spacing:-.03em;margin:9px 0 14px}
+.zz-lesson-head p{font-size:17px;margin:0}
+.zz-lesson-tabs{display:flex;gap:25px;border-bottom:1px solid var(--line);margin-bottom:26px;overflow:auto}
+.zz-lesson-tabs a{padding:8px 3px 12px;text-decoration:none;color:var(--muted);white-space:nowrap}
+.zz-lesson-tabs a[aria-current]{border-bottom:2px solid var(--accent);font-weight:650;color:var(--accent)}
+.zz-prose{max-width:850px}
+.zz-prose article{margin:0 0 23px}
+.zz-prose h2{font-size:21px;margin:0 0 5px}
+.zz-prose p{margin:0}
+.zz-links{padding-inline-start:20px;line-height:2}
+.zz-main .panel{margin-top:18px}
+.zz-main .zz-result{padding:12px 18px 16px;overflow-wrap:anywhere}
+.zz-main .zz-result>p{margin:8px 0}
+.zz-main .zz-result .metrics{margin-bottom:10px}
+.zz-main .zz-result details,.zz-after details,.zz-src{padding:10px 0;border-bottom:1px solid var(--line)}
+.zz-main summary{cursor:pointer}
+.zz-main summary:hover{color:var(--accent)}
+.zz-main pre{margin:8px 0 0;padding:12px;max-width:100%;overflow:auto;background:var(--subtle);border:1px solid var(--line);border-radius:6px;font:12px/1.6 var(--mono)}
+.zz-code-key{color:var(--accent);font-weight:700}
+.zz-main .zz-src{padding:12px}
+.zz-after{margin-top:26px}
+.zz-after dl{margin:12px 0}
+.zz-after dt{font-weight:650}
+.zz-after dd{margin:0 0 7px}
+.zz-after .toolbar{padding-left:0}
+.zz-source-grid,.zz-temporal{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px;padding:0 16px 14px}
+.zz-result>.zz-source-grid,.zz-result>.zz-temporal{padding-left:0;padding-right:0}
+.zz-source-grid aside,.zz-temporal>div{min-width:0;overflow-wrap:anywhere}
+.zz-source-diagram{max-height:363px;overflow:auto;cursor:grab;min-width:0}
+.zz-source-diagram:active{cursor:grabbing}
+.zz-source-diagram .diagram-svg{width:max(560px,var(--zz-zoom,100%));max-width:none;display:block}
+.zz-source-grid h4,.zz-temporal h4{margin:5px 0}
+.zz-source-grid p,.zz-temporal p{margin:5px 0}
+.zz-tree,.zz-yaml{max-height:415px;overflow:auto;border:1px solid var(--line);background:var(--subtle);border-radius:6px;padding:5px 10px}
+.zz-tree details{margin-left:10px}
+.zz-tree button,.zz-yaml button{text-align:left;display:block;color:var(--text);background:transparent;border:0;width:100%;font-size:12px;padding:3px 8px;border-radius:3px;white-space:pre}
+.zz-tree button:hover,.zz-yaml button:hover,.zz-yaml button[aria-pressed=true]{background:var(--accent-bg)}
+.zz-yaml button span{display:inline-block;width:32px;color:var(--muted);font:11px var(--mono)}
+.zz-lab-form details{border-bottom:1px solid var(--line);padding:8px 14px}
+.zz-lab-form details .form-strip{padding:9px 0;display:flex;flex-wrap:wrap}
+.zz-lab-form input:not([type=checkbox]){width:76px}
+.zz-lab-form .zz-check{display:flex;align-items:center;flex-direction:row;gap:4px}
+.zz-axis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:10px 0}
+.zz-axis fieldset{border:1px solid var(--line);min-width:0;display:flex;flex-wrap:wrap;gap:7px;align-items:end}
+.zz-axis select{width:90px}
+.zz-invalid:not(:empty){color:var(--danger,#a33);padding:8px 18px}
+.zz-main .zz-tabs{padding:6px 0}
+.zz-tabs button[aria-pressed=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent)}
+.zz-metrics .metric strong{font-size:clamp(15px,1.5vw,23px)}
+.zz-metrics .metric small{white-space:normal}
+.zz-hw-chain{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.zz-hw-chain>div{display:grid;gap:3px;flex:1 1 132px;padding:8px 10px;border:1px solid var(--line);background:var(--subtle);border-radius:5px}
+.zz-hw-chain small{color:var(--muted)}
+.zz-pes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.zz-pes>div{padding:5px;text-align:center;background:var(--accent-bg);border:1px solid var(--line);border-radius:4px;font:11px/1.5 var(--mono)}
+.zz-pes small{display:block;overflow-wrap:anywhere}
+.zz-pes .idle{background:var(--subtle);color:var(--muted)}
+.zz-occupancy,.zz-timeline{display:flex;width:100%;min-height:20px;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:12px 0 6px;background:var(--subtle)}
+.zz-timeline span,.zz-occupancy span{border-right:1px solid var(--paper);background:#a7c6b5;text-align:center;color:#142b20}
+.zz-timeline span:nth-child(2),.zz-occupancy span:nth-child(2){background:#d4b68f}
+.zz-timeline span:nth-child(3),.zz-occupancy span:nth-child(3){background:#c7b5dd}
+.zz-timeline span:nth-child(4){background:#96b8cb}
+.zz-timeline span:nth-child(5){background:#d09d9a}
+.zz-key{display:flex;flex-wrap:wrap;gap:12px;font-size:12px}
+.zz-origin{color:var(--accent);font:12px var(--mono)}
+.zz-scatter{display:block;width:min(100%,640px);margin:8px auto}
+.zz-scatter path,.zz-scatter polyline{fill:none;stroke:var(--muted)}
+.zz-scatter .frontier{stroke:var(--accent);stroke-width:2}
+.zz-scatter text{fill:var(--text);font:9px var(--mono)}
+.zz-scatter circle{fill:var(--accent);cursor:pointer;opacity:.65}
+.zz-scatter .selected,.zz-scatter circle:focus{fill:#b66f41;opacity:1;stroke:var(--text)}
+.zz-pr{margin:12px 0}
+.zz-pr div{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.zz-pr span{border:1px solid var(--line);min-width:26px;text-align:center;border-radius:4px;font:13px/26px var(--mono)}
+.zz-pr .a{background:#b6d6ca;color:#152921}.zz-pr .b{background:#ddc5a7;color:#38291c}.zz-pr .both{background:#285e46;color:white}
+@media(max-width:1000px){.zz-pes{grid-template-columns:repeat(4,minmax(0,1fr))}.zz-axis{grid-template-columns:1fr}}
+@media(max-width:750px){.zz-source-grid,.zz-temporal{grid-template-columns:1fr}.zz-lesson-head{padding-top:30px}.zz-sidebar nav{max-height:190px}.zz-main .zz-metrics{grid-auto-flow:row}}
